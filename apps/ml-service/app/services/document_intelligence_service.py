@@ -170,5 +170,3 @@ class DocumentIntelligenceService:
         return DocumentAnalysisResponse(document_type="hydrological_telemetry", summary=f"CSV dataset '{req.original_name}' ({size_kb:.1f} KB): {row_count} sampled rows, columns: {header_summary}.", climate_indicators={"sampled_rows": row_count, "columns": headers}, extracted_features=[f"{len(headers)} Columns", f"{row_count} Sampled Rows"])
 
 
-DocumentIntelligenceService._analyze_geospatial = _analyze_geospatial
-DocumentIntelligenceService._analyze_tabular_csv = _analyze_tabular_csv
